@@ -62,7 +62,15 @@ export GEMINI_API_KEY=your_key_here
 setx GEMINI_API_KEY "your_key_here"
 ```
 
+## 🌐 Deployment Links
+
+**User Dashboard:**  
+https://fynd-ai-assessment-4vmgazmxay6hce9nwmjqji.streamlit.app/
+
+**Admin Dashboard:**  
+https://fynd-ai-assessment-4vmgazmxay6hce9nwmjqji.streamlit.app/
+
 ---
 
 ## ✨ Author
-**Vinayak**
+**Vinayak Hotanahalli**
