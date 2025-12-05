@@ -1,0 +1,10 @@
+pandas
+numpy
+tqdm
+jupyter
+notebook
+google-generativeai
+streamlit
+matplotlib
+altair
+python-dotenv
